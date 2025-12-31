@@ -1,0 +1,19 @@
+Yes this is the Casino Reminder App
+
+
+Seudo 
+
+
+
+CASINO TYPE UI 
+
+
+FLASHI WORDS IN A 3D ROLL SEQUENCE 
+
+
+
+FACING FRONT IN A LIST CUYLINDRICAL AESTETHIC 
+
+
+
+
